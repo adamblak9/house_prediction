@@ -1,0 +1,339 @@
+Suburb,Lattitude,Longtitude,median_price,p25_price,p75_price,sales,median_distance,propertycount,region,council,top_seller,median_rooms,median_bathroom,median_car,median_landsize,median_building,median_year
+Abbotsford,-37.80309,144.9964,1021250.0,750000.0,1290000.0,102,2.5,4019.0,Northern Metropolitan,Yarra City Council,Biggin,2.0,1.0,1.0,147.0,97.0,1927.0
+Aberfeldie,-37.759365,144.89799499999998,1300000.0,847750.0,1703750.0,70,8.3,1543.0,Western Metropolitan,Moonee Valley City Council,Nelson,3.0,2.0,2.0,557.0,161.0,1970.0
+Airport West,-37.72272,144.87928499999998,752000.0,631500.0,876250.0,151,10.4,3464.0,Western Metropolitan,Moonee Valley City Council,Barry,3.0,1.0,1.0,535.0,130.0,1980.0
+Albanvale,-37.74485,144.77009,540000.0,506000.0,560000.0,9,14.0,1899.0,Western Metropolitan,Brimbank City Council,Sweeney,3.0,1.0,2.0,544.0,126.0,1980.0
+Albert Park,-37.8443,144.95333,1810000.0,1440000.0,2200000.0,93,3.3,3280.0,Southern Metropolitan,Port Phillip City Council,Greg,3.0,1.0,1.0,162.0,130.0,1900.0
+Albion,-37.7801,144.8175,635000.0,550500.0,746000.0,67,10.5,2185.0,Western Metropolitan,Brimbank City Council,Bells,3.0,1.0,2.0,578.0,120.0,1960.0
+Alphington,-37.7791,145.03012,1488500.0,831250.0,1826500.0,62,6.4,2211.0,Northern Metropolitan,Darebin City Council,Jellis,3.0,1.5,2.0,574.5,139.0,1961.0
+Altona,-37.86750000000001,144.819155,840000.0,660000.0,1030000.0,109,13.8,5301.0,Western Metropolitan,Hobsons Bay City Council,Barlow,3.0,1.0,2.0,530.0,120.0,1980.0
+Altona Meadows,-37.878705,144.7815,631250.0,556250.0,795750.0,26,15.5,7630.0,Western Metropolitan,Hobsons Bay City Council,Barry,3.0,2.0,2.0,503.0,151.5,1990.0
+Altona North,-37.83442,144.85,765000.0,681500.0,881500.0,143,11.1,5132.0,Western Metropolitan,Hobsons Bay City Council,hockingstuart,3.0,1.0,2.0,554.5,130.0,1970.0
+Ardeer,-37.77881,144.80053,620000.0,600000.0,647500.0,23,12.8,1281.0,Western Metropolitan,Brimbank City Council,Barry,3.0,1.0,2.0,604.0,112.0,1970.0
+Armadale,-37.8566,145.0185,1205000.0,609500.0,1934500.0,151,6.3,4836.0,Southern Metropolitan,Stonnington City Council,Jellis,2.0,1.0,1.0,212.0,106.0,1953.0
+Ascot Vale,-37.7761,144.91424,1000000.0,809000.0,1310000.0,221,5.9,6567.0,Western Metropolitan,Moonee Valley City Council,Nelson,3.0,1.0,1.0,304.5,137.0,1920.0
+Ashburton,-37.86783,145.0797,1601000.0,1415000.0,1870000.0,109,11.0,3052.0,Southern Metropolitan,Boroondara City Council,Jellis,3.0,2.0,2.0,668.0,189.0,1950.0
+Ashwood,-37.86591,145.10399999999998,1187750.0,934375.0,1373750.0,96,12.2,2894.0,Southern Metropolitan,Monash City Council,Buxton,3.0,2.0,2.0,699.5,132.0,1962.5
+Aspendale,-38.02357,145.10181,1035000.0,823750.0,1222500.0,28,21.5,2824.0,South-Eastern Metropolitan,Kingston City Council,hockingstuart,3.0,2.0,2.0,542.0,142.0,1980.0
+Aspendale Gardens,-38.0204,145.12268,882500.0,843750.0,963250.0,16,21.5,2243.0,South-Eastern Metropolitan,Kingston City Council,Ray,3.5,2.0,2.0,573.5,137.0,1980.0
+Attwood,-37.6712,144.88902,820000.0,665000.0,915000.0,13,16.5,1130.0,Northern Metropolitan,Hume City Council,Barry,4.0,2.0,2.0,643.0,231.5,2000.0
+Avondale Heights,-37.76063,144.859,815000.0,723750.0,904250.0,148,10.5,4502.0,Western Metropolitan,Moonee Valley City Council,Moonee,3.0,1.0,2.0,581.0,133.0,1970.0
+Bacchus Marsh,-37.670755,144.435605,431000.0,380250.0,473750.0,4,37.5,2871.0,Western Victoria,Moorabool Shire Council,FN,3.0,1.5,2.0,818.0,129.0,1973.0
+Balaclava,-37.871135,144.99586,610750.0,486000.0,1085000.0,52,6.4,2952.0,Southern Metropolitan,Port Phillip City Council,McGrath,2.0,1.0,1.0,147.0,85.0,1935.0
+Balwyn,-37.809,145.081,1810000.0,1126250.0,2400000.0,224,9.7,5682.0,Southern Metropolitan,Boroondara City Council,Jellis,3.0,2.0,2.0,651.0,200.0,1970.0
+Balwyn North,-37.7938,145.0865,1730000.0,1420000.0,2040000.0,297,9.2,7809.0,Southern Metropolitan,Boroondara City Council,Fletchers,4.0,2.0,2.0,691.0,187.5,1960.0
+Bayswater,-37.84896,145.25804,746500.0,640000.0,861500.0,34,23.2,5030.0,Eastern Metropolitan,Knox City Council,iTRAK,3.0,2.0,2.0,723.0,140.5,1970.0
+Bayswater North,-37.826355,145.28223,741500.0,701800.0,800000.0,18,23.2,3598.0,Eastern Metropolitan,Maroondah City Council,McGrath,3.0,2.0,2.0,656.0,147.0,1985.0
+Beaconsfield,-38.051410000000004,145.377015,603500.0,570250.0,636750.0,2,39.0,2332.0,Eastern Victoria,Cardinia Shire Council,Harcourts,3.5,1.5,1.5,680.0,244.0,2005.0
+Beaconsfield Upper,-38.0039,145.410375,719500.0,697250.0,741750.0,2,39.8,973.0,Eastern Victoria,Cardinia Shire Council,LJ,3.5,2.0,2.0,1031.0,161.0,1960.0
+Beaumaris,-37.982345,145.03866,1660000.0,1306750.0,1872500.0,82,17.3,5366.0,Southern Metropolitan,Bayside City Council,Buxton,4.0,2.0,2.0,688.0,223.0,1982.5
+Bellfield,-37.752475000000004,145.03951,802500.0,744875.0,893000.0,26,9.5,790.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,1.0,2.0,631.0,98.755,1955.0
+Bentleigh,-37.92441,145.04078,1300000.0,1020000.0,1526000.0,273,13.0,6795.0,Southern Metropolitan,Glen Eira City Council,Buxton,3.0,2.0,2.0,585.0,177.0,1965.0
+Bentleigh East,-37.9209,145.0686,1160000.0,913788.0,1300000.0,493,13.9,10969.0,Southern Metropolitan,Glen Eira City Council,Buxton,3.0,2.0,2.0,583.0,146.0,1970.0
+Berwick,-38.034415,145.34346499999998,755000.0,666000.0,927500.0,39,35.2,17093.0,Eastern Victoria,Casey City Council,Barry,4.0,2.0,2.0,687.0,191.5,2004.0
+Black Rock,-37.97361,145.01850000000002,1215000.0,822000.0,1950000.0,29,17.3,2866.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,550.0,175.0,1970.0
+Blackburn,-37.82378,145.14992,1300500.0,1070000.0,1581000.0,61,13.4,5713.0,Eastern Metropolitan,Whitehorse City Council,Noel,3.0,2.0,2.0,690.0,156.0,1960.0
+Blackburn North,-37.80547,145.156,1175000.0,992750.0,1300000.0,38,13.4,2867.0,Eastern Metropolitan,Whitehorse City Council,Noel,4.0,2.0,2.0,614.0,170.0,1966.5
+Blackburn South,-37.836,145.148805,1085000.0,968750.0,1259500.0,36,13.4,4387.0,Eastern Metropolitan,Whitehorse City Council,Noel,3.0,2.0,2.0,591.5,127.5,1974.0
+Bonbeach,-38.06503,145.12577499999998,965000.0,840000.0,1120000.0,13,27.0,2887.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,572.0,174.0,1967.5
+Boronia,-37.85624,145.28617,780000.0,720125.0,818775.0,42,25.0,9704.0,Eastern Metropolitan,Knox City Council,Ray,3.0,2.0,2.0,734.5,138.0,1970.0
+Botanic Ridge,-38.1452,145.2512,750000.0,750000.0,750000.0,1,34.7,1240.0,South-Eastern Metropolitan,Casey City Council,Bowman,4.0,2.0,2.0,629.0,223.0,2010.0
+Box Hill,-37.82459,145.12754,1338000.0,771500.0,1717500.0,84,13.1,4605.0,Eastern Metropolitan,Whitehorse City Council,Noel,3.0,1.0,1.0,625.5,134.0,1950.0
+Braybrook,-37.785,144.852,682000.0,575000.0,801500.0,81,10.8,3589.0,Western Metropolitan,Maribyrnong City Council,Barry,3.0,1.0,2.0,573.5,109.0,1960.0
+Briar Hill,-37.7063,145.12184,782500.0,698000.0,850000.0,20,16.1,1390.0,Eastern Metropolitan,Banyule City Council,Barry,3.0,1.0,1.0,598.0,143.0,1977.0
+Brighton,-37.9107,144.9984,1800000.0,1200000.0,2517500.0,317,11.2,10579.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,404.0,182.0,1966.0
+Brighton East,-37.9177,145.0164,1650000.0,1253000.0,2000000.0,266,10.7,6938.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,604.0,206.0,1956.0
+Broadmeadows,-37.6856,144.92574000000002,567500.0,444000.0,634500.0,79,14.0,4294.0,Northern Metropolitan,Hume City Council,YPA,3.0,1.0,1.0,639.5,105.5,1965.0
+Brookfield,-37.69635,144.55433,497000.0,453250.0,542250.0,4,29.8,3122.0,Western Victoria,Melton City Council,FN,3.5,2.0,2.0,673.0,189.0,2000.0
+Brooklyn,-37.821085,144.843125,630000.0,487500.0,750000.0,35,10.9,962.0,Western Metropolitan,Brimbank City Council,hockingstuart,3.0,1.0,2.0,228.5,129.0,2010.0
+Brunswick,-37.76445,144.963215,950000.0,681000.0,1252500.0,387,5.2,11918.0,Northern Metropolitan,Moreland City Council,Nelson,3.0,1.0,1.0,243.0,108.0,1920.0
+Brunswick East,-37.7721,144.9751,908500.0,570000.0,1173750.0,152,4.5,5533.0,Northern Metropolitan,Moreland City Council,Nelson,2.0,1.0,1.0,161.0,113.0,1960.0
+Brunswick West,-37.76285,144.9434,769000.0,468500.0,1150000.0,206,5.9,7082.0,Northern Metropolitan,Moreland City Council,Nelson,2.0,1.0,1.0,373.0,106.5,1960.0
+Bulla,-37.6353,144.8013,665000.0,665000.0,665000.0,1,22.9,271.0,Western Metropolitan,Hume City Council,Barry,3.0,1.0,5.0,,,
+Bulleen,-37.77163,145.09138,1190000.0,975000.0,1317500.0,130,11.8,4480.0,Eastern Metropolitan,Manningham City Council,Barry,4.0,2.0,2.0,617.0,180.0,1970.0
+Bullengarook,-37.4765,144.513,865000.0,700000.0,1050000.0,5,45.9,249.0,Northern Victoria,Macedon Ranges Shire Council,Raine,4.0,2.0,1.0,42800.0,283.0,1991.5
+Bundoora,-37.6964,145.062585,769000.0,681000.0,866500.0,131,12.1,10175.0,Northern Metropolitan,Banyule City Council,Barry,3.0,2.0,2.0,552.0,152.0,1980.0
+Burnley,-37.8289,145.0089,1207750.0,974000.0,1326250.0,12,2.4,438.0,Northern Metropolitan,Yarra City Council,Jellis,2.5,1.0,1.0,160.5,102.0,1940.0
+Burnside,-37.7484,144.74708,620000.0,575000.0,661250.0,7,14.8,1607.0,Western Metropolitan,Melton City Council,YPA,3.0,2.0,2.0,564.0,177.5,2000.0
+Burnside Heights,-37.732974999999996,144.757105,598000.0,576250.0,653750.0,10,14.8,1686.0,Western Metropolitan,Melton City Council,Barry,3.0,2.0,2.0,445.5,180.0,2007.0
+Burwood,-37.85156,145.10968,1250000.0,902000.0,1500000.0,157,11.7,5678.0,Southern Metropolitan,Monash City Council,Buxton,3.0,2.0,2.0,654.0,150.0,1960.0
+Burwood East,-37.854065,145.14389,1076500.0,980000.0,1197500.0,40,14.7,4048.0,Eastern Metropolitan,Whitehorse City Council,Fletchers,3.0,1.5,2.0,585.5,141.87405,1967.5
+Cairnlea,-37.759125,144.78308,699500.0,639000.0,755300.0,20,14.8,2674.0,Western Metropolitan,Brimbank City Council,Barry,4.0,2.0,2.0,481.0,174.0,2006.0
+Camberwell,-37.84098,145.07184999999998,1840000.0,1150000.0,2405000.0,279,7.8,8920.0,Southern Metropolitan,Boroondara City Council,Jellis,3.0,2.0,2.0,631.0,176.5,1955.0
+Campbellfield,-37.678264999999996,144.961825,500000.0,430000.0,620000.0,17,16.6,1889.0,Northern Metropolitan,Hume City Council,Raine,3.0,1.0,2.0,597.5,168.5,1975.0
+Canterbury,-37.824775,145.075165,2300000.0,1500000.0,2950000.0,85,9.0,3265.0,Southern Metropolitan,Boroondara City Council,Jellis,4.0,2.0,2.0,647.5,222.0,1945.0
+Carlton,-37.7979,144.97025,977500.0,666250.0,1505000.0,78,1.8,6786.0,Northern Metropolitan,Melbourne City Council,Nelson,2.0,1.0,1.0,100.0,81.5,1981.5
+Carlton North,-37.7852,144.97302,1412500.0,940000.0,1736250.0,76,3.2,3106.0,Northern Metropolitan,Melbourne City Council,Nelson,3.0,1.0,1.0,169.0,119.0,1902.5
+Carnegie,-37.8933,145.0567,817500.0,518250.0,1275000.0,230,11.4,7822.0,Southern Metropolitan,Glen Eira City Council,Ray,2.0,1.0,1.0,282.0,106.5,1970.0
+Caroline Springs,-37.73531,144.73543,585000.0,522500.0,690000.0,27,14.8,7719.0,Western Metropolitan,Melton City Council,Barry,3.0,2.0,2.0,400.0,186.0,2005.0
+Carrum,-38.07509,145.13036,765500.0,647500.0,855000.0,24,31.2,1989.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,1.0,2.0,355.0,100.0,1960.0
+Carrum Downs,-38.103875,145.188305,552500.0,527500.0,590000.0,23,34.9,8060.0,South-Eastern Metropolitan,Frankston City Council,Harcourts,3.0,2.0,2.0,587.0,132.0,1996.5
+Caulfield,-37.8864,145.0302,644000.0,486500.0,1075000.0,16,8.9,2379.0,Southern Metropolitan,Glen Eira City Council,Gary,2.0,1.0,1.0,387.0,88.5,1960.0
+Caulfield East,-37.884,145.0462,1000000.0,690000.0,1450000.0,19,9.3,608.0,Southern Metropolitan,Glen Eira City Council,Gary,2.0,1.0,2.0,581.5,169.0,1960.0
+Caulfield North,-37.868025,145.02325000000002,609000.0,521125.0,1413125.0,66,8.1,6923.0,Southern Metropolitan,Glen Eira City Council,Gary,2.0,1.0,1.0,307.0,86.5,1965.0
+Caulfield South,-37.89533,145.02224999999999,1281000.0,978750.0,1571875.0,84,9.3,5051.0,Southern Metropolitan,Glen Eira City Council,Gary,3.0,1.5,2.0,358.5,129.5,1950.0
+Chadstone,-37.88093,145.10199,977500.0,832500.0,1100000.0,83,13.6,3582.0,Southern Metropolitan,Monash City Council,Buxton,3.0,2.0,2.0,402.0,115.0,2000.0
+Chelsea,-38.046735,145.11879,840000.0,620000.0,970000.0,33,27.0,3906.0,South-Eastern Metropolitan,Kingston City Council,hockingstuart,3.0,1.0,2.0,533.5,126.0,1972.5
+Chelsea Heights,-38.04579,145.13483000000002,721000.0,698000.0,835250.0,19,27.0,2076.0,South-Eastern Metropolitan,Kingston City Council,Ray,3.0,1.5,2.0,553.0,167.5,1980.0
+Cheltenham,-37.96574,145.06700999999998,1020000.0,850000.0,1200000.0,145,17.9,9758.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,575.5,137.0,1970.0
+Chirnside Park,-37.755925000000005,145.321885,765000.0,715000.0,830000.0,9,27.1,3789.0,Eastern Victoria,Yarra Ranges Shire Council,Barry,3.0,2.0,2.0,797.0,183.0,1988.0
+Clarinda,-37.93764,145.1054,878000.0,792750.0,983000.0,19,17.5,2727.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,626.5,149.5,1975.0
+Clayton,-37.920429999999996,145.1207,1040000.0,800000.0,1330500.0,35,16.7,5837.0,South-Eastern Metropolitan,Monash City Council,Ray,3.0,1.0,2.0,716.0,128.0,1967.5
+Clayton South,-37.93663,145.12102499999997,840000.0,750000.0,955000.0,33,17.5,4734.0,South-Eastern Metropolitan,Kingston City Council,C21,3.0,1.0,2.0,600.0,119.0,1970.0
+Clifton Hill,-37.791615,144.99795999999998,1209000.0,880000.0,1480000.0,111,3.6,2954.0,Northern Metropolitan,Yarra City Council,Nelson,3.0,1.0,1.0,173.5,115.0,1905.5
+Clyde North,-38.11245,145.32485,635000.0,605000.0,662000.0,3,43.4,2987.0,Eastern Victoria,Casey City Council,Harcourts,4.0,2.0,2.0,,117.0,2012.0
+Coburg,-37.7454,144.9621,905000.0,723750.0,1090000.0,304,7.8,11204.0,Northern Metropolitan,Darebin City Council,Nelson,3.0,1.0,1.0,386.0,122.5,1940.0
+Coburg North,-37.72848,144.97023,800000.0,705250.0,897500.0,120,9.2,3445.0,Northern Metropolitan,Darebin City Council,Nelson,3.0,1.0,2.0,498.0,116.0,1960.0
+Coldstream,-37.7246,145.3846,630000.0,630000.0,630000.0,1,33.0,810.0,Eastern Victoria,Yarra Ranges Shire Council,Ray,3.0,2.0,6.0,859.0,,1980.0
+Collingwood,-37.79853,144.98808,910000.0,615000.0,1135000.0,93,1.6,4553.0,Northern Metropolitan,Yarra City Council,Jellis,2.0,1.0,1.0,116.0,90.0,1920.0
+Coolaroo,-37.66351,144.93204,458500.0,452000.0,510000.0,10,17.4,1124.0,Northern Metropolitan,Hume City Council,Barry,3.0,1.0,2.0,596.0,113.0,1970.0
+Craigieburn,-37.587815,144.91827,562500.0,502500.0,627500.0,211,20.6,15510.0,Northern Metropolitan,Hume City Council,Ray,3.0,2.0,2.0,484.0,160.5,2009.0
+Cranbourne,-38.099725,145.282265,572000.0,534500.0,703004.0,11,34.7,7680.0,South-Eastern Metropolitan,Casey City Council,O'Brien,3.0,2.0,2.0,581.5,200.0,1984.0
+Cranbourne North,-38.07898,145.3165,645000.0,572500.0,657500.0,3,34.7,6464.0,South-Eastern Metropolitan,Casey City Council,Eview,4.0,2.0,2.0,579.0,149.0,1990.0
+Cranbourne West,-38.10646,145.26263,523625.0,501687.5,603750.0,4,34.7,4939.0,South-Eastern Metropolitan,Casey City Council,Barry,3.0,2.0,3.0,564.0,123.0,2003.0
+Cremorne,-37.8282,144.992,1048000.0,751500.0,1279250.0,38,2.5,1123.0,Northern Metropolitan,Yarra City Council,Biggin,2.0,1.0,1.0,138.0,108.0,1920.0
+Croydon,-37.793490000000006,145.286605,840250.0,706875.0,996500.0,98,23.0,11925.0,Eastern Metropolitan,Maroondah City Council,McGrath,3.0,2.0,2.0,864.0,180.5,1970.0
+Croydon Hills,-37.778634999999994,145.26482499999997,970000.0,931000.0,1020000.0,13,23.0,1705.0,Eastern Metropolitan,Maroondah City Council,Hoskins,4.0,2.0,2.0,731.0,218.0,1985.0
+Croydon North,-37.767815,145.2855,815000.0,692750.0,882750.0,22,23.0,2985.0,Eastern Metropolitan,Maroondah City Council,McGrath,3.0,2.0,2.0,852.5,156.5,1982.5
+Croydon South,-37.8141,145.27655,915000.0,800000.0,1005000.0,11,23.0,1863.0,Eastern Metropolitan,Maroondah City Council,Jellis,3.0,1.0,2.0,630.0,164.5,1970.5
+Dallas,-37.668745,144.93781,495250.0,460500.0,532500.0,34,14.0,2246.0,Northern Metropolitan,Hume City Council,YPA,3.0,1.0,2.0,585.0,106.0,1965.0
+Dandenong,-37.98383,145.21644,570000.0,437500.0,675750.0,42,24.7,10894.0,South-Eastern Metropolitan,Greater Dandenong City Council,O'Brien,3.0,1.0,2.0,590.5,141.0,1970.0
+Dandenong North,-37.954719999999995,145.212165,647150.0,600000.0,724000.0,44,24.7,8322.0,South-Eastern Metropolitan,Greater Dandenong City Council,Barry,3.0,2.0,2.0,608.0,133.5,1975.0
+Deepdene,-37.81143,145.06792,1750000.0,1271250.0,2665000.0,7,7.9,892.0,Southern Metropolitan,Boroondara City Council,Marshall,4.0,2.0,2.0,833.0,271.0,1967.5
+Deer Park,-37.76545,144.77133,592000.0,557000.0,650000.0,41,14.8,6388.0,Western Metropolitan,Brimbank City Council,Stockdale,3.0,1.0,2.0,585.5,130.5,1990.0
+Delahey,-37.71711,144.77043,580000.0,530000.0,600000.0,19,18.0,2898.0,Western Metropolitan,Brimbank City Council,YPA,3.0,2.0,2.0,528.0,140.0,1995.0
+Derrimut,-37.78908,144.76019,750000.0,695000.0,855000.0,15,14.7,2276.0,Western Metropolitan,Brimbank City Council,Stockdale,4.0,2.0,2.0,540.0,221.5,2010.0
+Diamond Creek,-37.676249999999996,145.156995,742500.0,636000.0,862500.0,26,21.8,4258.0,Northern Victoria,Nillumbik Shire Council,Barry,3.0,2.0,2.0,767.0,139.5,1985.5
+Diggers Rest,-37.62355,144.7114,460000.0,417750.0,513250.0,8,27.7,1184.0,Western Metropolitan,Hume City Council,Raine,3.0,2.0,2.0,608.0,165.0,1982.5
+Dingley Village,-37.98146,145.12834,875000.0,801000.0,955000.0,45,22.2,3940.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,558.0,171.0,1980.0
+Docklands,-37.8141,144.9433,795000.0,527500.0,1010000.0,7,1.9,4707.0,Southern Metropolitan,Melbourne City Council,RT,2.0,2.0,2.0,0.0,128.0,
+Doncaster,-37.78457,145.1248,1300000.0,956000.0,1461975.0,204,13.9,9028.0,Eastern Metropolitan,Manningham City Council,Barry,4.0,2.0,2.0,658.0,161.5,1970.0
+Doncaster East,-37.78612,145.15866,1310000.0,1080000.0,1451000.0,121,14.3,10999.0,Eastern Metropolitan,Manningham City Council,Barry,3.0,2.0,2.0,660.5,170.0,1980.0
+Donvale,-37.797195,145.181045,1150000.0,904000.0,1440000.0,41,16.1,4790.0,Eastern Metropolitan,Manningham City Council,Barry,4.0,2.0,2.0,699.0,176.5,1980.0
+Doreen,-37.6038,145.1229,550000.0,508500.0,582750.0,35,25.9,7254.0,Northern Victoria,Nillumbik Shire Council,Barry,3.0,2.0,2.0,386.0,148.0,2011.5
+Doveton,-37.99444,145.23517,508000.0,463000.0,561750.0,19,28.8,3533.0,South-Eastern Metropolitan,Casey City Council,C21,3.0,1.0,2.0,587.0,97.5,1960.0
+Eaglemont,-37.7623,145.05962,1718500.0,1167500.0,2021500.0,40,10.3,1651.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,2.0,2.0,730.5,217.0,1955.5
+East Melbourne,-37.81525,144.9861,897500.0,682500.0,1496250.0,36,1.5,3040.0,Northern Metropolitan,Melbourne City Council,Caine,2.0,1.0,1.0,0.0,92.0,1975.0
+Edithvale,-38.038174999999995,145.116975,870000.0,719500.0,997500.0,39,27.0,2546.0,South-Eastern Metropolitan,Kingston City Council,hockingstuart,3.0,2.0,2.0,500.5,133.0,1975.0
+Elsternwick,-37.88575,145.008505,991000.0,692500.0,1766250.0,104,8.5,4898.0,Southern Metropolitan,Glen Eira City Council,Biggin,3.0,2.0,1.0,368.5,143.5,1920.0
+Eltham,-37.71312,145.153815,915750.0,806250.0,1054750.0,78,18.0,6990.0,Eastern Metropolitan,Banyule City Council,Morrison,3.0,2.0,2.0,842.0,182.0,1980.0
+Eltham North,-37.701004999999995,145.141475,900000.0,855000.0,922500.0,19,18.0,2346.0,Eastern Metropolitan,Banyule City Council,Barry,4.0,2.0,2.0,794.0,206.0,1985.0
+Elwood,-37.88014,144.9874,717000.0,559000.0,1255000.0,201,7.7,8989.0,Southern Metropolitan,Port Phillip City Council,Chisholm,2.0,1.0,1.0,175.5,83.0,1960.0
+Emerald,-37.93064,145.44327,655000.0,558500.0,782500.0,3,36.9,2259.0,Eastern Victoria,Cardinia Shire Council,Eview,2.0,1.0,0.0,1034.0,61.895,1970.0
+Endeavour Hills,-37.977965,145.26344,676250.0,631000.0,851000.0,22,28.5,8443.0,South-Eastern Metropolitan,Casey City Council,Del,3.5,2.0,2.0,669.0,145.0,1985.0
+Epping,-37.64102,145.035905,600000.0,528000.0,652000.0,149,19.6,10926.0,Northern Metropolitan,Whittlesea City Council,HAR,3.0,2.0,2.0,534.0,134.0,1995.0
+Essendon,-37.75004,144.909165,993000.0,645000.0,1475000.0,361,8.0,9264.0,Western Metropolitan,Moonee Valley City Council,Nelson,3.0,1.0,1.0,417.0,143.5,1970.0
+Essendon North,-37.738,144.901315,765000.0,447500.0,1202500.0,43,8.2,1308.0,Western Metropolitan,Moonee Valley City Council,Nelson,2.0,1.0,1.0,292.0,129.5,1965.0
+Essendon West,-37.75228,144.8858,1115000.0,805000.0,1353750.0,35,9.8,588.0,Western Metropolitan,Moonee Valley City Council,Nelson,3.0,2.0,2.0,544.0,192.0,1970.0
+Eumemmerring,-37.99841,145.24571,580000.0,547500.0,641500.0,3,28.8,845.0,South-Eastern Metropolitan,Casey City Council,Barry,3.0,2.0,2.0,899.0,,
+Eynesbury,-37.7941,144.5504,700000.0,700000.0,700000.0,1,29.8,852.0,Western Victoria,Melton City Council,Purplebricks,4.0,2.0,3.0,,241.0,2016.0
+Fairfield,-37.77445,145.01815,1095000.0,617500.0,1388250.0,72,5.8,2970.0,Northern Metropolitan,Darebin City Council,Jellis,3.0,1.0,1.0,368.0,112.0,1950.0
+Fawkner,-37.706554999999994,144.96765,669000.0,583000.0,757125.0,172,12.4,5070.0,Northern Metropolitan,Hume City Council,Brad,3.0,1.0,2.0,603.0,115.0,1960.0
+Ferntree Gully,-37.884205,145.27552500000002,760500.0,711000.0,850250.0,56,24.8,10788.0,Eastern Metropolitan,Knox City Council,Ray,3.0,2.0,2.0,737.0,162.0,1980.0
+Ferny Creek,-37.8773,145.3286,690000.0,690000.0,690000.0,1,29.5,604.0,Eastern Victoria,Yarra Ranges Shire Council,FN,3.0,1.0,2.0,,,
+Fitzroy,-37.79751,144.9804,1116500.0,761000.0,1531250.0,106,2.1,5825.0,Northern Metropolitan,Yarra City Council,Nelson,2.0,1.0,1.0,129.5,105.0,1950.0
+Fitzroy North,-37.7835,144.9824,1283000.0,870000.0,1600000.0,149,3.5,6244.0,Northern Metropolitan,Moreland City Council,Nelson,2.0,1.0,1.0,176.0,120.0,1900.0
+Flemington,-37.7845,144.92885,862750.0,458375.0,1100000.0,98,4.4,3593.0,Northern Metropolitan,Melbourne City Council,Nelson,2.0,1.0,1.0,189.5,100.0,1917.5
+Footscray,-37.795910000000006,144.89129,751000.0,447500.0,892000.0,220,6.4,7570.0,Western Metropolitan,Maribyrnong City Council,Jas,2.0,1.0,1.0,212.0,98.0,1960.0
+Forest Hill,-37.83834,145.170925,1038750.0,880000.0,1152750.0,50,15.4,4385.0,Eastern Metropolitan,Whitehorse City Council,Noel,3.0,1.0,2.0,588.5,140.0,1970.0
+Frankston,-38.147005,145.14459499999998,636000.0,567500.0,700250.0,91,38.0,17055.0,South-Eastern Metropolitan,Frankston City Council,O'Brien,3.0,1.5,2.0,632.0,140.5,1970.0
+Frankston North,-38.122794999999996,145.15438,493000.0,467000.0,519000.0,13,36.9,2500.0,Eastern Victoria,Frankston City Council,Ray,3.0,1.0,2.0,611.5,109.0,1960.0
+Frankston South,-38.16457,145.1208,870500.0,753750.0,1001500.0,40,38.0,7566.0,South-Eastern Metropolitan,Frankston City Council,hockingstuart,3.0,2.0,2.0,786.0,180.0,1968.0
+Gardenvale,-37.898455,145.00955,643500.0,379000.0,1400000.0,12,8.5,534.0,Southern Metropolitan,Glen Eira City Council,Biggin,2.0,2.0,2.0,355.0,152.0,1965.0
+Gisborne,-37.49666,144.59455,636000.0,528000.0,777500.0,23,45.9,3376.0,Northern Victoria,Macedon Ranges Shire Council,Raine,3.0,2.0,2.0,1290.0,177.0,1975.0
+Gisborne South,-37.545559999999995,144.614735,1140000.0,1035000.0,1245000.0,2,45.9,290.0,Northern Victoria,Macedon Ranges Shire Council,RT,3.5,2.0,6.0,40468.5,230.0,1990.0
+Gladstone Park,-37.68662,144.89133,652000.0,625500.0,688250.0,50,12.9,3285.0,Western Metropolitan,Hume City Council,Barry,3.0,2.0,2.0,557.0,134.0,1975.0
+Glen Huntly,-37.8904,145.0438,600000.0,442000.0,740000.0,49,10.4,2403.0,Southern Metropolitan,Glen Eira City Council,Woodards,2.0,1.0,1.0,100.0,78.0,1965.0
+Glen Iris,-37.85577,145.064255,1528800.0,798500.0,2018000.0,323,9.2,10412.0,Southern Metropolitan,Boroondara City Council,Marshall,3.0,2.0,2.0,625.0,158.0,1950.0
+Glen Waverley,-37.88425,145.16531,1252500.0,1100000.0,1500000.0,140,16.7,15321.0,Eastern Metropolitan,Monash City Council,Harcourts,3.5,2.0,2.0,714.0,152.0,1974.0
+Glenroy,-37.70215,144.92419999999998,644000.0,546250.0,770000.0,342,13.0,8870.0,Northern Metropolitan,Moreland City Council,Stockdale,3.0,1.0,2.0,640.5,120.5,1960.0
+Gowanbrae,-37.70443,144.8976,709000.0,613000.0,830000.0,43,13.6,1071.0,Western Metropolitan,Moreland City Council,Nelson,3.0,2.0,2.0,428.0,176.0,2005.0
+Greensborough,-37.70267,145.1011,816000.0,706500.0,920000.0,118,16.1,8524.0,Northern Metropolitan,Banyule City Council,Darren,3.0,2.0,2.0,626.0,149.0,1975.0
+Greenvale,-37.64203,144.89113,715000.0,642500.0,807500.0,75,20.4,4864.0,Northern Metropolitan,Hume City Council,Barry,4.0,2.0,2.0,653.5,219.5,2004.0
+Hadfield,-37.709535,144.94443,720500.0,599125.0,787250.0,88,12.1,2606.0,Northern Metropolitan,Moreland City Council,Stockdale,3.0,1.0,2.0,591.0,115.0,1960.0
+Hallam,-38.00128,145.2709,645000.0,627000.0,662500.0,9,32.3,3728.0,South-Eastern Metropolitan,Casey City Council,O'Brien,3.0,1.0,2.0,791.0,121.5,1990.0
+Hampton,-37.938,145.01,1580000.0,995125.0,2096250.0,220,13.7,5454.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,593.0,187.5,1970.0
+Hampton East,-37.93858,145.03043,1150000.0,918000.0,1325500.0,87,13.8,2356.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,579.0,150.0,1970.0
+Hampton Park,-38.03378,145.2621,622000.0,561000.0,625000.0,5,33.3,8256.0,South-Eastern Metropolitan,Casey City Council,FN,3.0,2.0,2.0,643.0,136.0,1993.5
+Hawthorn,-37.82215,145.03153,750500.0,517750.0,1657500.0,310,5.3,11308.0,Southern Metropolitan,Boroondara City Council,Jellis,2.0,1.0,1.0,234.0,104.0,1960.0
+Hawthorn East,-37.82995,145.0514,1320000.0,624750.0,1890000.0,194,7.5,6482.0,Southern Metropolitan,Boroondara City Council,Jellis,3.0,1.5,2.0,358.0,123.0,1962.0
+Healesville,-37.649525,145.525025,688000.0,669000.0,707000.0,2,45.2,3307.0,Northern Victoria,Yarra Ranges Shire Council,Mark,3.5,2.0,3.0,724.0,156.6,2009.0
+Heatherton,-37.95266,145.08088,790000.0,785000.0,875000.0,5,18.7,1048.0,South-Eastern Metropolitan,Kingston City Council,Greg,3.0,1.0,2.0,599.0,,
+Heathmont,-37.83058,145.24246,932000.0,820000.0,1051000.0,41,21.3,3794.0,Eastern Metropolitan,Maroondah City Council,Fletchers,3.0,2.0,2.0,724.0,146.0,1967.0
+Heidelberg,-37.75113,145.06743,856000.0,651750.0,1270500.0,79,10.6,2890.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,1.0,2.0,570.0,124.0,1972.0
+Heidelberg Heights,-37.741699999999994,145.05327,725000.0,650000.0,868750.0,122,10.5,2947.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,1.0,2.0,581.0,106.0,1955.0
+Heidelberg West,-37.7392,145.0409,675000.0,527125.0,752000.0,106,9.4,2674.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,1.0,1.5,580.0,90.5,1960.0
+Highett,-37.94934,145.03556,1195000.0,868500.0,1422500.0,92,16.0,4794.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,613.0,158.0,1970.0
+Hillside,-37.691069999999996,144.74596,650500.0,590000.0,733750.0,67,18.0,5556.0,Western Metropolitan,Brimbank City Council,Barry,4.0,2.0,2.0,666.0,192.0,2000.0
+Hoppers Crossing,-37.86833,144.69103,553500.0,515000.0,610000.0,151,18.4,13830.0,Western Metropolitan,Wyndham City Council,hockingstuart,3.0,2.0,2.0,581.0,139.5,1987.5
+Hughesdale,-37.8996,145.0811,989000.0,720000.0,1340000.0,60,13.0,3145.0,Southern Metropolitan,Monash City Council,Ray,3.0,1.0,2.0,545.5,127.0,1950.0
+Huntingdale,-37.90743500000001,145.10858000000002,1080000.0,870000.0,1122500.0,11,12.3,768.0,Southern Metropolitan,Monash City Council,Ray,3.0,1.0,2.0,601.5,139.0,1965.0
+Hurstbridge,-37.63763,145.20038,695000.0,647500.0,742500.0,2,26.1,1345.0,Northern Victoria,Nillumbik Shire Council,Mason,4.0,2.0,2.0,909.5,225.0,1985.0
+Ivanhoe,-37.7643,145.04129,1070000.0,785000.0,1473750.0,170,7.9,5549.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,2.0,2.0,566.5,152.0,1965.0
+Ivanhoe East,-37.774119999999996,145.057885,1745000.0,1446500.0,2137500.0,42,9.0,1554.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,2.0,2.0,743.5,248.0,1951.0
+Jacana,-37.687675,144.91107499999998,543500.0,460750.0,601250.0,48,14.0,851.0,Northern Metropolitan,Hume City Council,YPA,3.0,1.0,1.0,608.5,93.5,1960.0
+Kalkallo,-37.5304,144.94824,615000.0,615000.0,615000.0,1,20.6,121.0,Northern Metropolitan,Hume City Council,Barry,3.0,1.0,1.0,2023.0,,
+Kealba,-37.7358,144.825,577000.0,500000.0,642625.0,34,15.0,1202.0,Western Metropolitan,Brimbank City Council,Brad,3.5,2.0,2.0,568.0,163.0,1980.0
+Keilor,-37.71878,144.82492000000002,775000.0,683750.0,878500.0,20,14.5,2339.0,Western Metropolitan,Brimbank City Council,Brad,3.0,2.0,2.0,553.5,206.0,1975.0
+Keilor Downs,-37.72095,144.807685,675000.0,627500.0,715000.0,43,15.5,3656.0,Western Metropolitan,Brimbank City Council,Barry,3.0,2.0,2.0,705.0,177.0,1984.0
+Keilor East,-37.743165000000005,144.866425,810000.0,700000.0,930750.0,212,12.8,5629.0,Western Metropolitan,Brimbank City Council,Nelson,3.0,2.0,2.0,556.5,154.0,1980.0
+Keilor Lodge,-37.698750000000004,144.79771499999998,653000.0,640000.0,670000.0,5,15.5,570.0,Western Metropolitan,Brimbank City Council,Barry,3.0,2.0,1.5,651.0,153.0,1995.5
+Keilor Park,-37.72255,144.85739,690000.0,608000.0,756250.0,35,14.5,1119.0,Western Metropolitan,Brimbank City Council,Nelson,3.0,2.0,2.0,567.5,136.0,1975.0
+Kensington,-37.792955,144.9276,812750.0,512750.0,1050000.0,180,4.2,5263.0,Northern Metropolitan,Melbourne City Council,Nelson,2.0,1.0,1.0,169.0,99.0,1997.0
+Kew,-37.80488,145.03834,1565000.0,850000.0,2425000.0,313,5.6,10331.0,Southern Metropolitan,Boroondara City Council,Jellis,3.0,2.0,2.0,532.5,168.5,1960.0
+Kew East,-37.7936,145.0528,1754500.0,1303750.0,1975000.0,98,7.4,2671.0,Southern Metropolitan,Boroondara City Council,Jellis,3.0,2.0,2.0,684.0,186.5,1950.0
+Keysborough,-37.990335,145.164575,770000.0,736000.0,903000.0,27,25.2,8459.0,South-Eastern Metropolitan,Greater Dandenong City Council,Barry,3.0,2.0,2.0,539.0,168.0,1975.0
+Kilsyth,-37.799835,145.31885499999999,710000.0,668500.0,807000.0,19,26.0,4654.0,Eastern Metropolitan,Maroondah City Council,McGrath,3.0,1.0,2.0,900.0,120.0,1970.0
+Kings Park,-37.733135000000004,144.773565,560000.0,520000.0,614000.0,15,14.0,2878.0,Western Metropolitan,Brimbank City Council,Barry,3.0,1.0,2.0,555.0,126.0,1976.0
+Kingsbury,-37.7145,145.03400499999998,688500.0,585000.0,800000.25,36,12.1,1414.0,Northern Metropolitan,Darebin City Council,Ray,3.0,1.0,1.0,544.0,135.0,1970.0
+Kingsville,-37.80857,144.8807,915000.0,677350.0,1147500.0,63,6.4,1808.0,Western Metropolitan,Maribyrnong City Council,Jas,3.0,1.0,1.0,275.0,114.0,1920.0
+Knoxfield,-37.883085,145.250055,870000.0,795000.0,980000.0,17,23.3,2949.0,Eastern Metropolitan,Knox City Council,Barry,4.0,2.0,2.0,696.0,211.0,1981.0
+Kooyong,-37.84382,145.0343,1508000.0,1172500.0,2086250.0,8,5.9,394.0,Southern Metropolitan,Stonnington City Council,Marshall,2.5,2.0,3.0,620.0,339.0,1930.0
+Kurunjang,-37.666745000000006,144.59485,375000.0,345000.0,389000.0,13,31.7,3553.0,Northern Victoria,Melton City Council,PRDNationwide,3.0,2.0,2.0,652.5,138.0,2000.0
+Lalor,-37.668904999999995,145.01803999999998,663500.0,580500.0,710500.0,89,16.3,8279.0,Northern Metropolitan,Whittlesea City Council,HAR,3.0,1.0,2.0,562.5,120.5,1975.0
+Langwarrin,-38.15575,145.1978,565500.0,491000.0,661000.0,15,41.0,8743.0,Eastern Victoria,Frankston City Council,O'Brien,3.0,2.0,2.0,658.5,264.0,2007.0
+Laverton,-37.86191,144.77406,548750.0,472500.0,581875.0,6,15.5,2004.0,Western Metropolitan,Hobsons Bay City Council,Greg,3.0,1.0,3.0,614.0,105.5,1962.5
+Lilydale,-37.76052,145.367855,705000.0,656250.0,817500.0,6,29.9,6732.0,Eastern Victoria,Yarra Ranges Shire Council,Fletchers,3.5,2.0,2.0,797.5,125.0,2016.0
+Lower Plenty,-37.72774,145.1189,810000.0,580000.0,1062000.0,21,14.6,1624.0,Eastern Metropolitan,Banyule City Council,Morrison,3.0,2.0,2.0,758.5,134.0,1976.5
+Lynbrook,-38.0542,145.25663,613750.0,605625.0,621875.0,2,33.8,2322.0,South-Eastern Metropolitan,Casey City Council,LJ,3.0,2.0,2.0,,,
+Lysterfield,-37.91857,145.27292,730000.0,730000.0,730000.0,1,24.8,2126.0,South-Eastern Metropolitan,Knox City Council,Noel,3.0,1.0,2.0,622.0,106.0,1980.0
+Maidstone,-37.785225,144.87484999999998,709000.0,612375.0,829000.0,150,7.8,3873.0,Western Metropolitan,Maribyrnong City Council,Biggin,3.0,1.0,2.0,300.0,114.0,1995.0
+Malvern,-37.85892,145.0353,1995000.0,742875.0,2786250.0,118,7.4,4675.0,Southern Metropolitan,Stonnington City Council,Jellis,3.0,2.0,2.0,313.0,183.0,1967.0
+Malvern East,-37.8757,145.05739999999997,1500000.0,1057500.0,2100000.0,223,11.2,8801.0,Southern Metropolitan,Stonnington City Council,Marshall,3.0,2.0,2.0,547.5,147.0,1949.0
+Maribyrnong,-37.773635,144.889855,820000.0,510000.0,1101000.0,193,8.7,4918.0,Western Metropolitan,Maribyrnong City Council,Biggin,3.0,2.0,2.0,366.0,142.0,2000.0
+McKinnon,-37.90966,145.03656,1600000.0,1157250.0,1825000.0,31,11.4,2397.0,Southern Metropolitan,Glen Eira City Council,Buxton,3.0,2.0,2.0,567.5,144.5,1938.0
+Meadow Heights,-37.65123,144.920295,477500.0,418750.0,525000.0,52,17.4,4704.0,Northern Metropolitan,Hume City Council,YPA,3.0,1.0,2.0,596.0,111.5,1985.0
+Melbourne,-37.812434999999994,144.962715,637500.0,450000.0,820000.0,151,2.8,17496.0,Northern Metropolitan,Melbourne City Council,Dingle,2.0,1.0,1.0,0.0,67.0,2001.0
+Melton,-37.683785,144.57840499999998,409000.0,373875.0,488250.0,30,31.7,3600.0,Western Victoria,Melton City Council,PRDNationwide,3.0,2.0,2.0,595.0,135.0,1975.0
+Melton South,-37.70484999999999,144.573085,408500.0,359500.0,434375.0,56,29.8,4718.0,Western Victoria,Melton City Council,hockingstuart,3.0,1.0,2.0,603.0,116.0,1975.0
+Melton West,-37.67557,144.5572,426000.0,400000.0,469500.0,29,31.7,6065.0,Northern Victoria,Melton City Council,hockingstuart,3.0,2.0,2.0,735.0,150.0,1985.0
+Mentone,-37.98021,145.068875,892500.0,667750.0,1153750.0,94,20.0,6162.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,531.0,154.0,1975.0
+Mernda,-37.6019,145.08727,600000.0,538750.0,663250.0,84,25.9,5812.0,Northern Metropolitan,Whittlesea City Council,RW,4.0,2.0,2.0,448.0,164.0,2010.0
+Mickleham,-37.543805,144.89837,577500.0,518250.0,861250.0,8,20.6,1158.0,Northern Metropolitan,Hume City Council,Ray,4.0,3.0,2.0,501.0,316.5,2011.0
+Middle Park,-37.8507,144.96247,1880000.0,1500000.0,2643250.0,54,3.0,2019.0,Southern Metropolitan,Port Phillip City Council,Marshall,3.0,1.0,1.0,182.0,133.0,1900.0
+Mill Park,-37.666669999999996,145.061055,665500.0,590500.0,725750.0,158,17.9,10529.0,Northern Metropolitan,Whittlesea City Council,Ray,3.0,2.0,2.0,603.0,142.0,1985.0
+Mitcham,-37.816395,145.19844,971500.0,846250.0,1119500.0,94,17.2,6871.0,Eastern Metropolitan,Whitehorse City Council,Noel,3.0,2.0,2.0,627.5,149.0,1974.0
+Monbulk,-37.87931,145.41288,720000.0,720000.0,720000.0,1,34.1,1424.0,Eastern Victoria,Yarra Ranges Shire Council,Fletchers,4.0,2.0,2.0,1611.0,,
+Mont Albert,-37.816685,145.1098,1481000.0,769500.0,2100000.0,80,11.8,2079.0,Eastern Metropolitan,Boroondara City Council,Jellis,3.0,2.0,2.0,636.0,151.0,1950.0
+Montmorency,-37.72096,145.12601,880000.0,755000.0,960000.0,57,16.2,3891.0,Eastern Metropolitan,Banyule City Council,Jellis,3.0,2.0,2.0,821.0,157.0,1980.0
+Montrose,-37.81018,145.35396,735000.0,735000.0,735000.0,1,28.8,2493.0,Eastern Victoria,Yarra Ranges Shire Council,McGrath,4.0,2.0,2.0,846.0,160.0,1980.0
+Moonee Ponds,-37.76763,144.91901,1115000.0,786000.0,1422600.0,243,6.9,6232.0,Western Metropolitan,Moonee Valley City Council,Nelson,3.0,1.0,1.0,375.0,142.0,1930.0
+Moorabbin,-37.9404,145.0474,1002500.0,866250.0,1184750.0,110,14.6,2555.0,Southern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,593.0,133.0,1960.0
+Mooroolbark,-37.779435,145.317035,740000.0,680500.0,837750.0,39,26.5,8280.0,Eastern Victoria,Yarra Ranges Shire Council,Fletchers,3.0,2.0,2.0,879.0,117.5,1976.0
+Mordialloc,-38.00174,145.09359,908000.0,718750.0,1300000.0,56,21.5,3650.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,557.0,188.0,1980.0
+Mount Evelyn,-37.784255,145.381685,596500.0,558500.0,628750.0,4,31.6,3532.0,Eastern Victoria,Yarra Ranges Shire Council,Prof.,3.0,1.0,0.5,964.0,127.0,1970.0
+Mount Waverley,-37.87677,145.12783,1386000.0,1115000.0,1600000.0,169,14.2,13366.0,Eastern Metropolitan,Monash City Council,Jellis,3.0,2.0,2.0,723.0,161.0,1970.0
+Mulgrave,-37.92862,145.17268,900500.0,826297.0,1019625.0,76,18.8,7113.0,South-Eastern Metropolitan,Monash City Council,Ray,3.0,2.0,2.0,664.0,152.0,1970.0
+Murrumbeena,-37.895705,145.0709,1100000.0,688750.0,1417000.0,140,12.1,4442.0,Southern Metropolitan,Glen Eira City Council,Woodards,3.0,1.0,2.0,462.0,125.0,1970.0
+Narre Warren,-38.01706,145.30703,635000.0,577500.0,655000.0,16,34.1,9376.0,South-Eastern Metropolitan,Casey City Council,O'Brien,3.0,2.0,2.0,688.0,134.0,1996.0
+New Gisborne,-37.465244999999996,144.598145,690000.0,625000.0,717500.0,5,48.1,849.0,Northern Victoria,Macedon Ranges Shire Council,Raine,4.0,2.0,2.0,22675.0,22345.0,2002.0
+Newport,-37.84315,144.877705,950000.0,810000.0,1192000.0,211,8.4,5498.0,Western Metropolitan,Hobsons Bay City Council,Williams,3.0,1.0,2.0,363.0,137.0,1950.0
+Niddrie,-37.74,144.8868,930000.0,762500.0,1179500.0,134,11.2,2291.0,Western Metropolitan,Moonee Valley City Council,Barry,3.0,1.0,1.0,600.0,162.5,1975.0
+Noble Park,-37.97231,145.18022,650000.0,542500.0,728750.0,50,22.7,11806.0,South-Eastern Metropolitan,Greater Dandenong City Council,C21,3.0,1.0,2.0,650.0,126.0,1960.0
+North Melbourne,-37.80047,144.9475,726000.0,550000.0,1126000.0,121,1.8,6821.0,Northern Metropolitan,Melbourne City Council,Jellis,2.0,1.0,1.0,88.5,78.0,1975.0
+North Warrandyte,-37.72582,145.20868,902000.0,720000.0,1550000.0,5,21.1,1058.0,Eastern Metropolitan,Nillumbik Shire Council,Gardiner,3.0,2.0,2.0,1457.0,147.0,1970.0
+Northcote,-37.77315,145.0004,1205000.0,865000.0,1590000.0,345,5.3,11364.0,Northern Metropolitan,Darebin City Council,Nelson,3.0,1.0,1.0,306.5,118.0,1922.0
+Notting Hill,-37.90556,145.14698,1075000.0,925000.0,1210000.0,9,16.7,902.0,Southern Metropolitan,Monash City Council,Biggin,3.0,1.0,2.0,727.0,167.0,1970.0
+Nunawading,-37.81376,145.1764,960000.0,805750.0,1107500.0,56,15.4,4973.0,Eastern Metropolitan,Manningham City Council,Fletchers,3.0,2.0,2.0,616.0,136.0,1970.0
+Oak Park,-37.71656,144.916805,780000.0,617500.0,927500.0,115,11.5,2651.0,Northern Metropolitan,Moreland City Council,Brad,3.0,1.0,2.0,573.5,137.5,1982.0
+Oakleigh,-37.90191,145.0977,1045000.0,850875.0,1318750.0,78,14.0,3224.0,Southern Metropolitan,Monash City Council,Ray,3.0,1.0,2.0,564.5,146.0,1950.0
+Oakleigh East,-37.902045,145.116075,959000.0,876125.0,1241750.0,28,12.3,2547.0,Southern Metropolitan,Monash City Council,Ray,3.0,2.0,2.0,701.5,122.0,1970.0
+Oakleigh South,-37.9238,145.08787,986000.0,832500.0,1140500.0,111,14.7,3692.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,568.0,147.0,1970.0
+Officer,-38.068799999999996,145.42936,576500.0,562000.0,609250.0,4,43.3,2768.0,Eastern Victoria,Cardinia Shire Council,O'Brien,4.0,2.0,2.0,480.0,167.0,2013.0
+Ormond,-37.903495,145.0426,1076250.0,620625.0,1572500.0,126,11.8,3578.0,Southern Metropolitan,Glen Eira City Council,Buxton,3.0,1.0,1.0,458.0,130.5,1970.0
+Pakenham,-38.07646,145.46784,502500.0,475000.0,522750.0,15,47.3,17384.0,Eastern Victoria,Cardinia Shire Council,C21,4.0,2.0,2.0,649.0,171.5,2004.0
+Parkdale,-37.99309,145.08358,1057500.0,716250.0,1300000.0,80,21.5,5087.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,2.0,2.0,601.0,138.0,1970.0
+Parkville,-37.7864,144.9572,1265000.0,650000.0,1805000.0,49,2.6,2309.0,Northern Metropolitan,Melbourne City Council,Nelson,3.0,2.0,1.0,182.5,139.0,1895.0
+Pascoe Vale,-37.7251,144.9397,750000.0,585000.0,890250.0,308,9.9,7485.0,Northern Metropolitan,Moreland City Council,Nelson,3.0,1.0,2.0,495.0,114.0,1970.0
+Patterson Lakes,-38.07868,145.14743,670000.0,661750.0,737500.0,6,31.2,3351.0,South-Eastern Metropolitan,Kingston City Council,Buxton,3.0,1.0,2.5,497.5,104.0,2010.0
+Plenty,-37.67531,145.11988,1141000.0,1041500.0,1240500.0,2,20.1,777.0,Northern Victoria,Nillumbik Shire Council,Jellis,2.5,2.0,2.0,1000.0,,
+Plumpton,-37.71429,144.72492,615250.0,537500.0,652500.0,10,23.8,1490.0,Western Metropolitan,Melton City Council,YPA,3.0,2.0,2.0,477.0,178.0,2012.0
+Point Cook,-37.89869,144.7394,658850.0,598250.0,722000.0,96,14.7,15542.0,Western Metropolitan,Wyndham City Council,hockingstuart,4.0,2.0,2.0,498.0,191.5,2010.0
+Port Melbourne,-37.838195,144.9403,1190000.0,781625.0,1630250.0,268,3.8,8648.0,Southern Metropolitan,Melbourne City Council,Marshall,2.0,1.0,1.0,131.5,106.0,1998.5
+Prahran,-37.851659999999995,145.002815,1095000.0,612750.0,1500000.0,212,4.5,7717.0,Southern Metropolitan,Stonnington City Council,hockingstuart,2.0,1.0,1.0,142.0,100.5,1920.0
+Preston,-37.73895,145.00685,871000.0,700000.0,1018750.0,415,8.8,14577.0,Northern Metropolitan,Darebin City Council,Nelson,3.0,1.0,2.0,482.0,120.0,1950.0
+Princes Hill,-37.7828,144.96755,1575000.0,1252500.0,1900000.0,17,3.5,1008.0,Northern Metropolitan,Yarra City Council,Nelson,3.0,1.0,1.0,253.0,156.0,1890.0
+Research,-37.70222,145.18138,810000.0,667500.0,922500.0,6,18.0,938.0,Eastern Metropolitan,Nillumbik Shire Council,Jellis,3.5,1.0,1.0,731.0,131.5,1970.0
+Reservoir,-37.71295,145.00986999999998,680000.0,541500.0,825000.0,727,11.2,21650.0,Northern Metropolitan,Darebin City Council,Barry,3.0,1.0,2.0,537.0,110.5,1970.0
+Richmond,-37.82046,145.00187499999998,1045000.0,652500.0,1346000.0,439,2.6,14949.0,Northern Metropolitan,Yarra City Council,Biggin,2.0,1.0,1.0,155.0,98.0,1970.0
+Riddells Creek,-37.45709,144.68045,791000.0,730000.0,854625.0,4,47.4,1475.0,Northern Victoria,Macedon Ranges Shire Council,Raine,4.0,2.0,3.5,1321.5,272.4,2011.0
+Ringwood,-37.80982,145.23473,901750.0,764500.0,1112500.0,60,19.9,7785.0,Eastern Metropolitan,Maroondah City Council,Carter,3.0,2.0,2.0,680.0,142.0,1977.0
+Ringwood East,-37.812205000000006,145.25223,868000.0,769250.0,1069500.0,36,21.3,4407.0,Eastern Metropolitan,Maroondah City Council,Barry,3.0,2.0,2.0,669.0,116.0,1965.0
+Ringwood North,-37.79739,145.22562,957500.0,848750.0,1031250.0,28,19.9,3619.0,Eastern Metropolitan,Manningham City Council,Philip,4.0,2.0,2.0,710.0,133.0,1982.5
+Ripponlea,-37.8788,144.9954,605000.0,510000.0,782000.0,17,7.4,821.0,Southern Metropolitan,Port Phillip City Council,hockingstuart,2.0,1.0,1.0,481.0,107.0,1970.0
+Rockbank,-37.733745,144.66532999999998,647500.0,550000.0,721250.0,4,23.8,538.0,Western Metropolitan,Melton City Council,HAR,3.0,1.5,2.0,925.0,,
+Rosanna,-37.739155,145.07,980000.0,800000.0,1160000.0,121,11.4,3540.0,Eastern Metropolitan,Banyule City Council,Miles,3.0,1.0,2.0,613.0,141.5,1960.0
+Rowville,-37.92502,145.24796,920000.0,795000.0,1001000.0,33,23.5,11667.0,South-Eastern Metropolitan,Knox City Council,Harcourts,4.0,2.0,2.0,675.0,217.5,1994.0
+Roxburgh Park,-37.62909,144.9273,559250.0,471750.0,607500.0,74,20.6,5833.0,Northern Metropolitan,Hume City Council,Raine,3.0,2.0,2.0,517.0,178.0,2000.0
+Sandhurst,-38.0817,145.19654,645000.0,642500.0,655000.0,3,34.7,1721.0,South-Eastern Metropolitan,Frankston City Council,Eview,4.0,2.0,2.0,419.0,187.0,2010.0
+Sandringham,-37.9524,145.01634,1650000.0,1050000.0,1875000.0,73,15.2,4497.0,Southern Metropolitan,Bayside City Council,Buxton,3.0,2.0,2.0,515.5,170.0,1950.0
+Scoresby,-37.89113999999999,145.225345,952000.0,890000.0,1040000.0,13,22.2,2206.0,Eastern Metropolitan,Knox City Council,Barry,4.0,2.0,2.0,730.0,151.5,1980.0
+Seabrook,-37.87896,144.75625,607500.0,575000.0,636250.0,6,15.5,1793.0,Western Metropolitan,Hobsons Bay City Council,LJ,3.0,2.0,2.0,531.0,111.0,1994.5
+Seaford,-38.10471,145.13668,767500.0,600750.0,820000.0,40,35.4,8077.0,South-Eastern Metropolitan,Frankston City Council,Harcourts,3.0,2.0,2.0,630.0,156.0,1970.0
+Seaholme,-37.86411,144.84389,1000000.0,852500.0,1296250.0,18,11.0,852.0,Western Metropolitan,Hobsons Bay City Council,Greg,3.0,2.0,2.0,560.0,192.5,2005.0
+Seddon,-37.8064,144.8902,955000.0,826250.0,1102500.0,95,6.6,2417.0,Western Metropolitan,Maribyrnong City Council,Jas,3.0,1.0,1.0,220.0,111.0,1910.0
+Silvan,-37.839839999999995,145.45027499999998,1077500.0,1073750.0,1081250.0,2,34.6,457.0,Eastern Victoria,Yarra Ranges Shire Council,Harcourts,3.5,2.0,2.5,57245.0,,
+Skye,-38.099365000000006,145.20045,537849.0,513750.0,576773.5,4,34.7,2756.0,South-Eastern Metropolitan,Frankston City Council,Harcourts,3.5,1.5,1.5,521.0,152.0,1988.5
+South Kingsville,-37.83053,144.8711,825000.0,620750.0,974000.0,30,9.1,984.0,Western Metropolitan,Hobsons Bay City Council,Jas,3.0,1.0,2.0,312.5,126.5,1980.0
+South Melbourne,-37.835505,144.962255,1200000.0,807500.0,1750000.0,149,1.9,5943.0,Southern Metropolitan,Port Phillip City Council,Greg,3.0,2.0,1.0,128.0,112.5,1900.0
+South Morang,-37.63634,145.08635,635000.0,542000.0,695750.0,90,20.5,7969.0,Northern Metropolitan,Whittlesea City Council,HAR,4.0,2.0,2.0,529.0,172.0,2005.0
+South Yarra,-37.83983,144.99145,800000.0,515000.0,1400000.0,328,3.3,14887.0,Southern Metropolitan,Melbourne City Council,hockingstuart,2.0,1.0,1.0,0.0,81.5,1970.0
+Southbank,-37.8267,144.96648,595000.0,526750.0,718500.0,59,1.2,8400.0,Southern Metropolitan,Melbourne City Council,Greg,2.0,1.0,1.0,0.0,79.0,2000.0
+Spotswood,-37.828025,144.8784,927000.0,831750.0,1125000.0,47,7.7,1223.0,Western Metropolitan,Hobsons Bay City Council,Jas,3.0,1.0,2.0,394.5,123.5,1950.0
+Springvale,-37.942715,145.155705,765000.0,697750.0,880750.0,38,20.8,7412.0,South-Eastern Metropolitan,Greater Dandenong City Council,iSell,3.0,1.0,2.0,619.5,96.5,1952.5
+Springvale South,-37.9748,145.15213,765250.0,682500.0,815750.0,8,22.2,4054.0,South-Eastern Metropolitan,Greater Dandenong City Council,Harcourts,3.0,1.0,2.0,638.0,105.0,1980.0
+St Albans,-37.74515,144.80459,617500.0,528500.0,675000.0,98,14.0,14042.0,Western Metropolitan,Brimbank City Council,Barry,3.0,1.0,2.0,581.5,130.0,1974.0
+St Helena,-37.68969,145.13166,903500.0,875000.0,931500.0,10,16.1,915.0,Eastern Metropolitan,Banyule City Council,Darren,4.0,2.0,2.0,772.5,167.0,1985.0
+St Kilda,-37.8641,144.9821,600000.0,465000.0,961750.0,303,6.1,13240.0,Southern Metropolitan,Port Phillip City Council,hockingstuart,2.0,1.0,1.0,124.0,74.0,1967.5
+Strathmore,-37.7345,144.917,1197000.0,910000.0,1437500.0,150,9.7,3284.0,Western Metropolitan,Moonee Valley City Council,Nelson,3.0,2.0,2.0,616.5,183.0,1971.0
+Strathmore Heights,-37.713570000000004,144.8966,800000.0,780000.0,950000.0,13,12.5,389.0,Western Metropolitan,Moonee Valley City Council,Nelson,4.0,2.0,2.0,537.0,199.0,1988.0
+Sunbury,-37.578630000000004,144.71617,520000.0,473750.0,590500.0,140,31.7,14092.0,Western Metropolitan,Hume City Council,YPA,3.0,2.0,2.0,666.0,148.0,1990.0
+Sunshine,-37.78808,144.83808,722500.0,612000.0,850000.0,182,12.6,3755.0,Western Metropolitan,Brimbank City Council,Douglas,3.0,1.0,1.0,512.5,115.5,1955.0
+Sunshine North,-37.7692,144.835035,640000.0,560000.0,715000.0,125,13.3,4217.0,Western Metropolitan,Brimbank City Council,Douglas,3.0,1.0,2.0,588.5,130.0,1962.5
+Sunshine West,-37.7914,144.80984,600000.0,520250.0,695000.0,170,13.5,6763.0,Western Metropolitan,Brimbank City Council,Barry,3.0,1.0,2.0,616.0,130.0,1970.0
+Surrey Hills,-37.8275,145.096745,1550000.0,930000.0,2100000.0,201,11.2,5457.0,Southern Metropolitan,Boroondara City Council,Fletchers,3.0,2.0,2.0,609.0,198.0,1950.0
+Sydenham,-37.70063,144.7631,600500.0,478125.0,663625.0,26,18.0,3640.0,Western Metropolitan,Brimbank City Council,Barry,3.0,2.0,2.0,646.0,153.0,2000.0
+Tarneit,-37.847155,144.66481,526000.0,465000.0,575000.0,37,18.4,10160.0,Western Metropolitan,Wyndham City Council,hockingstuart,3.0,2.0,2.0,427.5,156.0,2009.0
+Taylors Hill,-37.715,144.75072,691000.0,638750.0,728250.0,32,18.0,4242.0,Western Metropolitan,Melton City Council,Barry,4.0,2.0,2.0,619.5,210.5,2005.0
+Taylors Lakes,-37.7021,144.78587,738500.0,688750.0,790875.0,58,15.5,5336.0,Western Metropolitan,Brimbank City Council,Barry,4.0,2.0,2.0,678.0,230.0,1993.0
+Templestowe,-37.76073,145.15528,1390000.0,1252500.0,1700000.0,71,15.5,6202.0,Eastern Metropolitan,Manningham City Council,Barry,4.0,2.0,2.0,783.0,262.0,1985.0
+Templestowe Lower,-37.7656,145.112,1155000.0,1000000.0,1340000.0,177,13.8,5420.0,Eastern Metropolitan,Manningham City Council,Barry,4.0,2.0,2.0,712.0,177.5,1970.0
+The Basin,-37.861355,145.30876,580600.0,532650.0,632500.0,4,27.0,1690.0,Eastern Metropolitan,Knox City Council,iTRAK,3.0,1.0,1.5,901.0,102.0,1960.0
+Thomastown,-37.679215,145.01035,640000.0,556000.0,727500.0,83,15.3,7955.0,Northern Metropolitan,Whittlesea City Council,HAR,3.0,1.0,2.0,560.0,124.5,1975.0
+Thornbury,-37.7583,145.0062,930000.0,638000.0,1235500.0,267,7.0,8870.0,Northern Metropolitan,Darebin City Council,Nelson,2.0,1.0,1.0,335.0,108.0,1959.0
+Toorak,-37.84266,145.0126,1005000.0,691500.0,2117500.0,172,4.6,7217.0,Southern Metropolitan,Stonnington City Council,Jellis,2.5,1.0,1.0,117.0,128.5,1970.0
+Travancore,-37.781490000000005,144.935335,1100000.0,431500.0,1506000.0,15,4.3,1052.0,Western Metropolitan,Moonee Valley City Council,Nelson,2.0,1.0,1.0,321.0,82.0,1960.0
+Truganina,-37.84434,144.7194,545250.0,450750.0,604000.0,20,18.4,5811.0,Western Metropolitan,Melton City Council,Barry,3.0,2.0,2.0,375.0,159.0,2010.0
+Tullamarine,-37.69816,144.87751500000002,610000.0,521000.0,697500.0,47,12.9,3296.0,Western Metropolitan,Brimbank City Council,Jason,3.0,1.0,1.0,534.0,121.0,1980.0
+Upwey,-37.912409999999994,145.327405,825000.0,700000.0,950000.0,2,29.3,2591.0,Eastern Victoria,Yarra Ranges Shire Council,Harcourts,3.5,1.5,2.0,1596.5,195.0,2009.0
+Vermont,-37.83523,145.19828,999000.0,900000.0,1150000.0,34,17.2,4181.0,Eastern Metropolitan,Maroondah City Council,Noel,4.0,2.0,2.0,630.0,161.0,1975.5
+Vermont South,-37.85562,145.1842,1205500.0,1078500.0,1330000.0,32,17.2,4280.0,Eastern Metropolitan,Whitehorse City Council,Ray,4.0,2.0,2.0,784.0,190.0,1980.0
+Viewbank,-37.736545,145.08955,960000.0,869500.0,1089375.0,76,11.350000000000001,2698.0,Eastern Metropolitan,Banyule City Council,Miles,4.0,2.0,2.0,648.0,163.0,1975.0
+Wallan,-37.407985,144.977655,484000.0,420500.0,577500.0,11,44.2,3988.0,Northern Victoria,Mitchell Shire Council,Barry,4.0,2.0,2.0,738.5,136.0,1985.0
+Wandin North,-37.77,145.4147,1150000.0,1150000.0,1150000.0,1,35.2,1130.0,Eastern Victoria,Yarra Ranges Shire Council,Max,4.0,2.0,2.0,40500.0,,
+Wantirna,-37.85298,145.23028,963500.0,895000.0,1090500.0,40,14.7,5424.0,Eastern Metropolitan,Knox City Council,Ray,4.0,2.0,2.0,734.0,176.0,1980.0
+Wantirna South,-37.876115,145.2312,1045000.0,932500.0,1192750.5,47,14.7,7082.0,Eastern Metropolitan,Knox City Council,Barry,3.0,2.0,2.0,717.0,202.0,1990.0
+Warrandyte,-37.74525,145.20807,1181000.0,875000.0,1465000.0,12,21.1,2003.0,Eastern Metropolitan,Manningham City Council,Barry,4.0,2.0,2.0,1529.0,257.5,1985.0
+Warranwood,-37.773205000000004,145.24752999999998,1015000.0,922500.0,1032500.0,3,19.9,1595.0,Eastern Metropolitan,Maroondah City Council,McGrath,4.0,2.0,2.0,921.0,197.0,1980.0
+Waterways,-38.012924999999996,145.13135,1248500.0,1086750.0,1265250.0,4,21.5,709.0,South-Eastern Metropolitan,Kingston City Council,Ray,4.0,2.0,2.0,612.0,244.0,2007.5
+Watsonia,-37.7115,145.08191,740000.0,653500.0,855500.0,87,14.9,2329.0,Northern Metropolitan,Banyule City Council,Barry,3.0,1.0,2.0,584.0,114.0,1960.0
+Watsonia North,-37.69876,145.08723,762500.0,728000.0,828750.0,24,14.5,1442.0,Northern Metropolitan,Banyule City Council,Barry,3.0,1.0,2.0,572.5,145.0,1970.0
+Wattle Glen,-37.66773,145.1824,987500.0,911250.0,1063750.0,2,23.6,642.0,Northern Victoria,Nillumbik Shire Council,Fletchers,4.5,2.0,2.0,601.0,189.0,2012.0
+Werribee,-37.893375,144.65749,500000.0,460000.0,580000.0,146,14.7,16166.0,Western Metropolitan,Wyndham City Council,YPA,3.0,2.0,2.0,580.0,137.5,1985.0
+Werribee South,-37.94082,144.72156,497500.0,426250.0,568750.0,2,14.7,821.0,Western Metropolitan,Wyndham City Council,Harcourts,3.0,3.0,2.0,1315.0,,
+West Footscray,-37.7961,144.8707,830000.0,576250.0,940625.0,168,8.2,5058.0,Western Metropolitan,Maribyrnong City Council,Jas,3.0,1.0,2.0,369.0,113.0,1950.0
+West Melbourne,-37.8082,144.94632,1010000.0,660000.0,1315000.0,51,3.1,2230.0,Northern Metropolitan,Melbourne City Council,Nelson,3.0,1.0,1.0,95.5,118.5,1996.0
+Westmeadows,-37.678405,144.88896,613000.0,548125.0,701500.0,42,16.5,2474.0,Northern Metropolitan,Hume City Council,YPA,3.0,2.0,2.0,557.5,135.0,1980.0
+Wheelers Hill,-37.9077,145.18419,1171000.0,1070000.0,1280000.0,65,16.7,7392.0,South-Eastern Metropolitan,Monash City Council,Barry,4.0,2.0,2.0,700.0,190.0,1980.0
+Whittlesea,-37.51232,145.11501,472500.0,432500.0,529000.0,4,35.5,2170.0,Northern Victoria,Whittlesea City Council,Brad,3.0,2.0,1.0,972.0,135.0,2009.0
+Wildwood,-37.604,144.80604,1030000.0,1030000.0,1030000.0,1,31.7,83.0,Western Metropolitan,Hume City Council,RE,5.0,2.0,2.0,89030.0,,
+Williams Landing,-37.856134999999995,144.740215,591000.0,532500.0,700000.0,7,17.6,1999.0,Western Metropolitan,Wyndham City Council,hockingstuart,4.0,2.0,2.0,445.5,220.5,2011.5
+Williamstown,-37.8608,144.893,1270000.0,945000.0,1630000.0,175,8.0,6380.0,Western Metropolitan,Hobsons Bay City Council,Williams,3.0,2.0,2.0,307.0,155.0,1974.0
+Williamstown North,-37.856015,144.88166,871500.0,534500.0,1198750.0,28,8.9,802.0,Western Metropolitan,Hobsons Bay City Council,Williams,3.0,1.0,2.0,345.0,141.0,1970.0
+Windsor,-37.8554,144.9972,854000.0,557500.0,1400000.0,83,5.1,4380.0,Southern Metropolitan,Port Phillip City Council,Marshall,2.0,1.0,1.0,141.5,96.0,1970.0
+Wollert,-37.61387,145.03301,598750.0,525225.0,640500.0,52,25.5,2940.0,Northern Metropolitan,Whittlesea City Council,hockingstuart,4.0,2.0,2.0,400.0,178.5,2014.0
+Wonga Park,-37.745995,145.28228000000001,1357500.0,1128750.0,1586250.0,2,25.2,1328.0,Eastern Victoria,Manningham City Council,Hoskins,4.0,2.5,2.0,0.0,241.5,1910.0
+Wyndham Vale,-37.89087,144.62082,505700.0,455000.0,556500.0,53,27.2,5262.0,Western Metropolitan,Wyndham City Council,hockingstuart,3.0,2.0,2.0,545.0,135.0,2000.0
+Yallambie,-37.72795,145.1001,780250.0,720000.0,857000.0,45,15.0,1369.0,Northern Metropolitan,Banyule City Council,Barry,3.0,2.0,2.0,589.5,154.0,1978.0
+Yarra Glen,-37.65391,145.37389,620000.0,620000.0,620000.0,1,31.4,1160.0,Northern Victoria,Yarra Ranges Shire Council,Buckingham,3.0,2.0,1.0,863.0,180.56,1975.0
+Yarraville,-37.8172,144.88580000000002,942500.0,780000.0,1156000.0,250,7.0,6543.0,Western Metropolitan,Maribyrnong City Council,Jas,3.0,1.0,2.0,305.0,119.5,1950.0

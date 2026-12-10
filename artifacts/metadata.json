@@ -1,0 +1,46 @@
+{
+  "trained_at": "2026-12-10T10:48:45",
+  "n_rows": 27242,
+  "n_train": 21793,
+  "n_test": 5449,
+  "n_suburbs": 338,
+  "cv_r2": 0.849,
+  "test_metrics": {
+    "R2": 0.810255014574975,
+    "MAE": 155646.36360787548,
+    "RMSE": 283384.1374935697,
+    "MAPE": 14.031341029681391,
+    "n_test": 5449,
+    "baseline_MAE": 427177.0963479538,
+    "baseline_MAPE": 42.364419657309554,
+    "interval_low": -0.1915659757380339,
+    "interval_high": 0.24600250881012053,
+    "interval_low_50": -0.09194596671618926,
+    "interval_high_50": 0.11852588449488394
+  },
+  "train_r2": 0.9457467366279096,
+  "market_start": "2016-01-28",
+  "market_end": "2018-03-17",
+  "cbd": {
+    "lat": -37.8136,
+    "lon": 144.9631
+  },
+  "type_labels": {
+    "h": "House",
+    "t": "Townhouse",
+    "u": "Unit / Apartment"
+  },
+  "method_labels": {
+    "S": "Sold",
+    "SP": "Sold prior to auction",
+    "PI": "Passed in",
+    "VB": "Vendor bid",
+    "SA": "Sold after auction"
+  },
+  "model": "Random Forest (200 trees)",
+  "params": {
+    "max_depth": 30,
+    "min_samples_leaf": 2,
+    "max_features": 0.3
+  }
+}

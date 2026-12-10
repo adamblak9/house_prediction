@@ -1,0 +1,64 @@
+feature,importance
+target__Suburb,0.22824810266052342
+num__BuildingArea_log,0.13930839174791876
+onehot__Type_u,0.0747665321189047
+num__Rooms,0.07292265082485137
+target__SellerG,0.059496025983905916
+onehot__Regionname_Southern Metropolitan,0.05621868406982679
+num__Distance,0.05609463610143665
+onehot__Type_h,0.04733357977537043
+num__Lattitude,0.04620496211161075
+num__Longtitude,0.04241647916474999
+num__Landsize_log,0.0397400810608881
+num__YearBuilt,0.024949804073282147
+num__Bathroom,0.023663929451038193
+num__DaysSince,0.016164410165821246
+num__Car,0.012904761234597559
+num__Propertycount,0.009888331064930726
+num__SaleMonth,0.008284687728361705
+onehot__CouncilArea_Boroondara City Council,0.005665722930777659
+onehot__Type_t,0.003724166201746837
+onehot__Method_S,0.0035409639608923187
+onehot__Regionname_Western Metropolitan,0.0033635772223241734
+onehot__Regionname_Northern Metropolitan,0.0022348794865989343
+onehot__Regionname_Eastern Metropolitan,0.0017780441794928248
+onehot__Method_PI,0.0017540016034385297
+onehot__CouncilArea_Stonnington City Council,0.0017518136838126286
+onehot__Method_VB,0.0015879300256167077
+onehot__CouncilArea_Melbourne City Council,0.0015563123302066927
+onehot__CouncilArea_Glen Eira City Council,0.0015137293539983956
+onehot__CouncilArea_Port Phillip City Council,0.0012536120087284562
+onehot__CouncilArea_Hume City Council,0.0011794286690212125
+onehot__Method_SP,0.001114311991143672
+onehot__CouncilArea_Moonee Valley City Council,0.0007532581409308383
+onehot__CouncilArea_Monash City Council,0.0007343354300035306
+onehot__CouncilArea_Bayside City Council,0.0007271680797289117
+onehot__CouncilArea_Maribyrnong City Council,0.0007046154120530855
+onehot__CouncilArea_Banyule City Council,0.000680888401816919
+onehot__CouncilArea_Darebin City Council,0.0006608442335560309
+onehot__CouncilArea_Wyndham City Council,0.000659097632803718
+onehot__CouncilArea_Yarra City Council,0.0005558559696576381
+onehot__CouncilArea_Brimbank City Council,0.0005143716562481638
+onehot__CouncilArea_Melton City Council,0.0004233075784115343
+onehot__CouncilArea_Manningham City Council,0.0003881628534752318
+onehot__Regionname_South-Eastern Metropolitan,0.00038750587115454933
+onehot__CouncilArea_Hobsons Bay City Council,0.0003532708938075164
+onehot__CouncilArea_Moreland City Council,0.00032593797817802615
+onehot__CouncilArea_Kingston City Council,0.0002612115549831548
+onehot__Regionname_Western Victoria,0.00021753994147371696
+onehot__CouncilArea_Whittlesea City Council,0.00019019834827410393
+onehot__CouncilArea_Whitehorse City Council,0.0001476535681632703
+onehot__CouncilArea_Maroondah City Council,0.00012950919500524308
+onehot__CouncilArea_Greater Dandenong City Council,9.5423865666277e-05
+onehot__CouncilArea_Casey City Council,7.336077453323131e-05
+onehot__CouncilArea_Knox City Council,7.168778361985026e-05
+onehot__CouncilArea_Frankston City Council,7.14789117666492e-05
+onehot__Regionname_Northern Victoria,5.8886042667343154e-05
+onehot__Regionname_Eastern Victoria,5.75369367352432e-05
+onehot__Method_SA,5.5601349149736885e-05
+onehot__CouncilArea_Macedon Ranges Shire Council,2.4434589231621432e-05
+onehot__CouncilArea_Cardinia Shire Council,1.666767088051638e-05
+onehot__CouncilArea_Yarra Ranges Shire Council,1.5434582759222844e-05
+onehot__CouncilArea_Nillumbik Shire Council,1.3497658448258094e-05
+onehot__CouncilArea_Mitchell Shire Council,5.925728201661616e-06
+onehot__CouncilArea_Moorabool Shire Council,7.883807978461754e-07
