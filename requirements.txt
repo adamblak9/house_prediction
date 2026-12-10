@@ -1,8 +1,9 @@
-streamlit>=1.40
-pandas>=2.2
-plotly>=5.20
 folium>=0.17
 streamlit-folium>=0.20
-scikit-learn==1.6.1
+streamlit
+pandas
 numpy==2.2.4
+scikit-learn==1.6.1
 joblib==1.4.2
+plotly
+scipy
